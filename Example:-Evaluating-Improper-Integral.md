@@ -1,0 +1,1 @@
+$\int_1^\infty \frac{1}{x^2} \mathrm{d}x$
